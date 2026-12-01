@@ -15,4 +15,4 @@ Full-stack engineer and architect with 15+ years of experience, based in Belgium
 - **[KitchenDocs](https://kitchendocs.app)**: document SaaS for restaurants ([code](https://github.com/karen-chobanyan/kitchendocs))
 - **[GoldenPick](https://goldenpick.app)**: production ERP for a jewelry manufacturer
 
-[Website](https://karenchobanyan.me) · [Atero Solutions](https://atero.solutions) · [LinkedIn](https://www.linkedin.com/in/karen-chobanyan-b687693a) · [Upwork](https://www.upwork.com/freelancers/karenchobanyan)
+[Website](https://karenchobanyan.me) · [Atero Solutions](https://atero.solutions) · [LinkedIn](https://www.linkedin.com/in/karen-chobanyan-b687693a) 
